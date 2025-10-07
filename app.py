@@ -1,2 +1,2 @@
-print(hola git) 
-'print(segunda l¡nea)' 
+print("hola git") 
+print("segunda lÃ­nea")
